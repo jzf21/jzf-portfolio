@@ -76,10 +76,10 @@ export default function Sidebar() {
             className={`flex items-center gap-2.5 px-4 py-2 text-[13px] transition-colors ${
               item.decorative
                 ? "cursor-default text-[#bbb]"
-                : `cursor-pointer hover:bg-surface-hover ${
+                : `cursor-pointer hover:bg-surface-hover border-l-2 ${
                     active
-                      ? "border-l-2 border-accent text-text-primary font-medium"
-                      : "text-text-secondary"
+                      ? "border-accent text-text-primary font-medium"
+                      : "border-transparent text-text-secondary"
                   }`
             }`}
           >

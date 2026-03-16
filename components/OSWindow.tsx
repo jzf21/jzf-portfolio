@@ -12,7 +12,7 @@ export default function OSWindow({
   children,
 }: OSWindowProps) {
   return (
-    <section id={sectionId} className="mb-7">
+    <section id={sectionId} className="mb-7 scroll-mt-16">
       <div className="text-[10px] uppercase tracking-[2px] font-bold text-section-label mb-3">
         {sectionLabel}
       </div>
