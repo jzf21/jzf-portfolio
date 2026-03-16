@@ -1,0 +1,5 @@
+{"type":"server-started","port":62160,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:62160","screen_dir":"/Users/actio/codebase/portfolio/.superpowers/brainstorm/21444-1773671382"}
+{"type":"screen-added","file":"/Users/actio/codebase/portfolio/.superpowers/brainstorm/21444-1773671382/visual-style.html"}
+{"type":"screen-added","file":"/Users/actio/codebase/portfolio/.superpowers/brainstorm/21444-1773671382/layout-design.html"}
+{"type":"screen-added","file":"/Users/actio/codebase/portfolio/.superpowers/brainstorm/21444-1773671382/waiting.html"}
+{"type":"server-stopped","reason":"idle timeout"}
